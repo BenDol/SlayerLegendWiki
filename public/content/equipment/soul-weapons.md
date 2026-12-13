@@ -8,7 +8,7 @@ tags:
   - weapons
   - end-game
 category: Equipment
-date: 2026-08-16
+date: 2026-12-13
 ---
 # <span class="text-gray-900 dark:text-gray-100">Soul Weapons Overview</span>
 
@@ -18,7 +18,7 @@ There are **81 soul weapons** in the wiki's current dataset, each with evocative
 
 # <span class="text-gray-900 dark:text-gray-100">Crafting and Disassembly</span>
 
-Soul weapons don't enhance the way normal gear does - you craft them, and their power comes from which ones you've made and what you do with them afterward. Made a weapon you no longer need? **Disassembly** returns a portion of the souls spent (half, on the early weapons), so soul investment is never fully sunk. The colors matter beyond flavor too: the [companions](/companions) each carry a late-unlocking skill that boosts the **completion effect** of one soul color's weapons - Ellie for Green, Miho for Red, Luna for Blue - one of several places the game rewards keeping systems aligned.
+Soul weapons don't enhance the way normal gear does - you craft them, and their power comes from which ones you've made and what you do with them afterward. Made a weapon you no longer need? **Disassembly** returns exactly half of the souls the weapon cost to craft - on every soul weapon, from the first to the last - so soul investment is never fully sunk. The colors matter beyond flavor too: the [companions](/companions) each carry a late-unlocking skill that boosts the **completion effect** of one soul color's weapons - Ellie for Green, Miho for Red, Luna for Blue - one of several places the game rewards keeping systems aligned.
 
 # <span class="text-gray-900 dark:text-gray-100">Engraving: The Grid Game</span>
 

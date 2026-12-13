@@ -8,7 +8,7 @@ tags:
   - progression
   - stats
 category: Character
-date: 2025-12-21T00:00:00.000Z
+date: 2026-12-13
 order: 0
 ---
 # <span class="text-gray-900 dark:text-gray-100">Latent Power Overview</span>
@@ -29,7 +29,7 @@ If the random allocation of stats is not to your liking you can reset them and t
 
 
 # <span class="text-gray-900 dark:text-gray-100">Awakened Latent Power</span>
-This content is unlocked after achieving the <img src="/images/content/promotions/12-dragonos.png" alt="" class="inline-image" style="display: inline-block; vertical-align: middle;width: 27px; height: 30px; margin: -2px 0 0 0;;" data-inline="true" />**<span class="text-yellow-300 dark:text-yellow-200">Dragonos</span>** promotion. Your latent power is awakened and can now be used to enhance your stats with a new currency called <img src="/images/content/goods/Goods_AwakenDragonForce_1.png" alt="" class="inline-image" style="display: inline-block; vertical-align: middle;width: 25px; height: 25px; margin: -2px 0 0 0;" data-inline="true" />**<span class="text-amber-600 dark:text-amber-400">Dragon Spark</span>**. Stats can be increased up to a maximum of 4 times using this.
+This content is unlocked after achieving the <img src="/images/content/promotions/12-dragonos.png" alt="" class="inline-image" style="display: inline-block; vertical-align: middle;width: 27px; height: 30px; margin: -2px 0 0 0;;" data-inline="true" />**<span class="text-yellow-300 dark:text-yellow-200">Dragonos</span>** promotion (recommended at character level 1,500). Your latent power is awakened and can now be used to enhance your stats with a new currency called <img src="/images/content/goods/Goods_AwakenDragonForce_1.png" alt="" class="inline-image" style="display: inline-block; vertical-align: middle;width: 25px; height: 25px; margin: -2px 0 0 0;" data-inline="true" />**<span class="text-amber-600 dark:text-amber-400">Dragon Spark</span>**. Stats can be increased up to a maximum of 4 times using this.
 
 
 There is a grading and star system that determines the strength of your awakened latent power. Higher grades indicate stronger awakened latent power. To progress to the next grade, you must complete the star system. Each grade requires six stars to upgrade. To earn a star, you must successfully ignite a total of 20 upgrades. Upgrades can be lost depending on how you choose to ignite. 

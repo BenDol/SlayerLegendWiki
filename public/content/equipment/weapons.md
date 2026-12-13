@@ -4,7 +4,7 @@ title: Weapons Guide
 description: The Slayer Legend weapon system - rarity grades from Common to Immortal, drops versus summons, equip and owned effects, and how to progress your blade.
 tags: [equipment, weapons, progression]
 category: Equipment
-date: 2026-08-16
+date: 2026-12-13
 ---
 
 # <span class="text-gray-900 dark:text-gray-100">Weapons Overview</span>
@@ -19,7 +19,7 @@ Weapons climb through rarity tiers - **Common, Great, Rare, Epic, Legendary, Myt
 
 Two channels:
 
-- **Stage drops.** Monsters drop weapons at a low rate (a fraction of a percent per kill - yes, it really is that low, which is why drop-rate buffs matter). Drop quality scales with your stage: the opening stages drop Common G4, and by the stage 500 range you're seeing Legendary-grade drops. Drops alone won't carry your weapon progression, but they quietly feed your owned effects and fusion material all game long.
+- **Stage drops.** Monsters drop weapons at a low rate (a fraction of a percent per kill - yes, it really is that low, which is why drop-rate buffs matter). Drop quality scales with your stage: the opening stages drop Common G4, Rare from stage 43, Epic from stage 71, Legendary G4 from stage 147 and Legendary G3 from stage 221 - and Legendary G3 is as high as stage drops ever go, so every grade above it has to come from somewhere else. Drops alone won't carry your weapon progression, but they quietly feed your owned effects and fusion material all game long.
 - **Summoning.** The shop's weapon summon, paid in diamonds, is your real engine. Summon levels rise as you pull, improving the available pool - and this is precisely why the community's diamond priority list puts weapon summons at the top. Early game, mid game, it's rarely wrong to put spare diamonds here.
 
 Five copies of the same grade [fuse](/equipment/fusion) into one weapon of the next grade up, which turns summon volume into steady ladder progress even when luck is cold.

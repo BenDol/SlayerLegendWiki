@@ -1,0 +1,99 @@
+{
+  "$comment": "Content update calendar for slayerlegend.wiki. Read by scripts/content-cycle-status.mjs (npm run content:status, and the SessionStart hook in .claude/settings.json). Plan and rules: .claude/content-updates/PLAN.md. status is planned | done | skipped; a done cycle needs completed (YYYY-MM-DD).",
+  "cadenceDays": 14,
+  "remindDaysBefore": 2,
+  "cycles": [
+    {
+      "id": "2026-12-a",
+      "due": "2026-12-13",
+      "status": "done",
+      "completed": "2026-12-13",
+      "theme": "Accuracy pass: promotions, equipment and skills checked against the game data",
+      "summary": "Cross-checked 9 guide pages against public/data and fixed what the data contradicts: promotion recommended-level column and corrected ladder ratios, Orichalcum/Black Mithril spelling, stage drop grades (Legendary G4 from 147/150, G3 cap from 221/225), soul weapon disassembly is always half, Meditation/Dancing Waves/Hot Blast/Ice Shower/Rave effects, Heat stones only apply to Speed Sword and Earth's Will, Giga Impact 50% stun chance, Dragonos recommended level on Latent Power. Removed an unsupported relic scaling claim.",
+      "pages": [
+        "character/promotions",
+        "character/latent-power",
+        "equipment/weapons",
+        "equipment/accessories",
+        "equipment/soul-weapons",
+        "equipment/relics",
+        "skills/skills",
+        "skills/skill-refinement",
+        "database/skills"
+      ]
+    },
+    {
+      "id": "2026-12-b",
+      "due": "2026-12-27",
+      "status": "planned",
+      "theme": "Skill Database: range and max-level columns",
+      "focus": [
+        "database/skills: add a Range column from skills.json (range 0 = Self); Flame Slash and Hellfire Slash disagree with their own descriptions (5 vs 4, 7 vs 6) - check in-game and use the in-game number",
+        "database/skills: add a max-level value column (value = base + upgrade x (maxLevel - 1), as SkillCard.jsx computes it)",
+        "skills/skills: two icon galleries may show the wrong art (12_EarthCount.png under Common, 11_CycloneBlade.png under Epic) - check in-game before changing",
+        "Find out what the passive skills' cooldown field means before the database shows it"
+      ],
+      "ownerInput": "In-game check of the two range values and the two icons."
+    },
+    {
+      "id": "2027-01-a",
+      "due": "2027-01-10",
+      "status": "planned",
+      "theme": "Companions: At a Glance tables and exact passive costs",
+      "focus": [
+        "companions/ellie, miho, luna: add an At a Glance table like Zeke's (element, class, passive, late-game tie-in, option slots)",
+        "Replace 'nearly twelve million stones / two million emeralds' with 11,796,000 and 1,990,575 once confirmed in-game",
+        "companion-characters.json lists Zeke's passive at 745,000 stones / 126,650 emeralds (vs 11.8M / 2M for the others) - confirm in-game before touching companions/enhancement or zeke",
+        "Fix the 'Earth Ineraction' typo in public/data/companion-characters.json"
+      ],
+      "ownerInput": "In-game check of companion passive costs, Zeke's in particular."
+    },
+    {
+      "id": "2027-01-b",
+      "due": "2027-01-24",
+      "status": "planned",
+      "theme": "Spirits: per-step effect values",
+      "focus": [
+        "spirits/information: add the five evolution-step values per spirit from spirit-characters.json (Bo steps 3-4 are unknown - leave them blank, do not guess)",
+        "Confirm how the 5 data steps map onto the 8 evolution stages before publishing",
+        "Spirit level cap: the builder stops at 300 (SpiritSlot.jsx) but spirit-upgrades.json goes to 400 - find the real cap and align both"
+      ],
+      "ownerInput": "Screenshot or note of one spirit's evolution screen."
+    },
+    {
+      "id": "2027-02-a",
+      "due": "2027-02-07",
+      "status": "planned",
+      "theme": "Soul weapons: completion bonuses, grid sizes and the craft ladder",
+      "focus": [
+        "equipment/soul-weapons: completion-effect table (ATK/HP %) from soul-weapon-grids.json; note the non-monotonic step at Expectation",
+        "Grid sizes: Pride to Hope use 4x4, Calmness onward 5x5",
+        "Craft ladder table (cost, ATK, stage requirement) from soul-weapons.json; IDs 48-57 have no stage requirement in the data",
+        "Settle the craft currency (the data and two components disagree) before naming it"
+      ],
+      "ownerInput": "Confirm which souls the craft cost is paid in."
+    },
+    {
+      "id": "2027-02-b",
+      "due": "2027-02-21",
+      "status": "planned",
+      "theme": "First-hand guide written from play",
+      "focus": [
+        "Write one new guide from the owner's own play (the guides section has no sub-pages yet): e.g. a promotion-battle walkthrough for the Ether to Dark Nox stretch, with own screenshots",
+        "Verify the Dark Nox HP multiplier in-game: promotions.json has classHP 16000, every other rank has HP = ATK (160,000)"
+      ],
+      "ownerInput": "The guide itself must come from the owner's play; Claude edits and formats."
+    },
+    {
+      "id": "2027-03-checkpoint",
+      "due": "2027-03-07",
+      "status": "planned",
+      "theme": "AdSense readiness checkpoint (no content work)",
+      "focus": [
+        "Count cycles completed since 2026-12-13 and content commits per month",
+        "Export Search Console Performance (3 months) and compare clicks, indexed pages and position with the 2026-10-09 baseline",
+        "Decide whether to file the 5th AdSense review; only if the update trail is unbroken"
+      ]
+    }
+  ]
+}

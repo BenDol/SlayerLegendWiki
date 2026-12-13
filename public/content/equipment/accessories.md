@@ -8,7 +8,7 @@ tags:
   - rings
   - necklaces
 category: Equipment
-date: 2026-08-16
+date: 2026-12-13
 order: 0
 ---
 # <span class="text-gray-900 dark:text-gray-100">Accessories Overview</span>
@@ -17,7 +17,7 @@ Accessories are your second equipment slot, running on the same machinery as [we
 
 # <span class="text-gray-900 dark:text-gray-100">Getting Accessories</span>
 
-- **Stage drops.** Accessories actually drop more generously than weapons in the early stages, starting at Common grades and scaling up to Legendary-grade drops around the stage 500 range. As with weapons, drops feed your owned-effect collection and fusion pipeline all game.
+- **Stage drops.** Accessories actually drop more generously than weapons in the early stages, starting at Common grades and reaching Legendary G4 from stage 150 and Legendary G3 from stage 225, the highest grade an accessory drop can be. As with weapons, drops feed your owned-effect collection and fusion pipeline all game.
 - **Summoning.** The shop's accessory summon works like the weapon summon, diamonds in, with the pool improving as your summon level climbs.
 
 # <span class="text-gray-900 dark:text-gray-100">When to Invest</span>

@@ -85,13 +85,13 @@
       "stats"
     ],
     "category": "Character",
-    "date": "2025-12-21T00:00:00.000Z",
+    "date": "2026-12-13T00:00:00.000Z",
     "order": 0
   },
   {
     "id": "character/promotions",
     "title": "Promotions",
-    "description": "Every character promotion from Stone to Eldenwood with the ATK/HP multipliers each grants, plus advice on when to promote and why the boosts matter.",
+    "description": "Every character promotion from Stone to Eldenwood with the ATK/HP multiplier and recommended level for each, plus advice on when to promote and why the boosts matter.",
     "content": "<span class=\"text-gray-900 dark:text-gray-100\">Promotion Overview</span> Promotions are the backbone of your slayer's raw power. Each one is cleared by beating its promotion battle, and each grants a permanent multiplier to your ATK and HP - starting at a modest x2 at Bronze and compounding all the way to x42,000,000 at Eldenwood. Because the multipliers apply to everything else you build (stats, equipment, class bonuses), clearing your next promotion is almost always worth more than any other s",
     "section": "character",
     "sectionTitle": "Character",
@@ -103,7 +103,7 @@
       "progression"
     ],
     "category": "Character",
-    "date": "2025-12-21T00:00:00.000Z",
+    "date": "2026-12-13T00:00:00.000Z",
     "order": 0
   },
   {
@@ -337,7 +337,7 @@
       "database"
     ],
     "category": "Database",
-    "date": "2026-08-16T00:00:00.000Z",
+    "date": "2026-12-13T00:00:00.000Z",
     "order": 0
   },
   {
@@ -356,7 +356,7 @@
       "necklaces"
     ],
     "category": "Equipment",
-    "date": "2026-08-16T00:00:00.000Z",
+    "date": "2026-12-13T00:00:00.000Z",
     "order": 0
   },
   {
@@ -449,7 +449,7 @@
       "end-game"
     ],
     "category": "Equipment",
-    "date": "2026-08-16T00:00:00.000Z",
+    "date": "2026-12-13T00:00:00.000Z",
     "order": 0
   },
   {
@@ -468,7 +468,7 @@
       "end-game"
     ],
     "category": "Equipment",
-    "date": "2026-08-16T00:00:00.000Z",
+    "date": "2026-12-13T00:00:00.000Z",
     "order": 0
   },
   {
@@ -486,7 +486,7 @@
       "progression"
     ],
     "category": "Equipment",
-    "date": "2026-08-16T00:00:00.000Z",
+    "date": "2026-12-13T00:00:00.000Z",
     "order": 0
   },
   {
@@ -908,7 +908,7 @@
       "progression"
     ],
     "category": "Skills",
-    "date": "2026-08-16T00:00:00.000Z",
+    "date": "2026-12-13T00:00:00.000Z",
     "order": 0
   },
   {
@@ -924,7 +924,7 @@
       "skills"
     ],
     "category": "Skills",
-    "date": "2026-01-05",
+    "date": "2026-12-13T00:00:00.000Z",
     "order": 0
   },
   {

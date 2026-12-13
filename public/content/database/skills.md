@@ -4,7 +4,7 @@ title: Skill Database
 description: Complete data reference for all 46 skills in Slayer Legend - element, MP cost, cooldown, max level, base values and per-level scaling for every grade.
 category: Database
 tags: [skills, database]
-date: 2026-08-16
+date: 2026-12-13
 ---
 
 # <span class="text-gray-900 dark:text-gray-100">Skill Database</span>
@@ -72,7 +72,7 @@ For icons and a visual browse, see the [Skills Gallery](/skills/skills); for how
 | **Rage** | Fire | 50 | 15s | 20 | For 10s, ATK rises as HP falls. Base +2% ATK per -1% HP (+0.1%/Lv) |
 | **Meditation** | Water | 40 | 15s | 10 | Instantly charges cooldown of all skills. Base 30% (+1%/Lv) |
 | **Red Lightning** | Wind | 25 | 12s | 130 | 60 lightning strikes within range 20. Base 170% (+17%/Lv) |
-| **Giga Impact** | Earth | 40 | 10s | 130 | Penetrating shockwave in range 5 with stun. Base 2,580% (+258%/Lv) |
+| **Giga Impact** | Earth | 40 | 10s | 130 | Penetrating shockwave in range 5 with a 50% stun chance. Base 2,580% (+258%/Lv) |
 
 # <span class="text-gray-900 dark:text-gray-100">Mythic Skills</span>
 

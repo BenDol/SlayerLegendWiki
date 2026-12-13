@@ -8,7 +8,7 @@ tags:
   - enhancement
   - progression
 category: Skills
-date: 2026-08-16
+date: 2026-12-13
 ---
 
 # <span class="text-gray-900 dark:text-gray-100">Refinement Overview</span>
@@ -25,7 +25,7 @@ Refinement is the fine-tuning layer of the skill system: **skill stones** that a
 
 Stones come in two tiers - **A** and **B**, with B the stronger roll - and each stone carries one of the four elements (Fire, Water, Wind, Earth), displayed in the element's color. 
 
-What "required attacks" means, since it's the least obvious of the three: several passives scale per swing - Speed Sword grants attack speed every 5 attacks, Earth's Will grants ATK every 7. A Heat Stone shrinks that counter, so the ramp climbs faster. On ramping builds that's not a minor tweak; it changes how quickly a fight reaches full power.
+What "required attacks" means, since it's the least obvious of the three: two passives scale per swing - Speed Sword grants attack speed every 5 attacks, Earth's Will grants ATK every 7. A Heat Stone shrinks that counter, so the ramp climbs faster. On ramping builds that's not a minor tweak; it changes how quickly a fight reaches full power.
 
 # <span class="text-gray-900 dark:text-gray-100">Matching Stones to Skills</span>
 
@@ -33,7 +33,7 @@ The right stone depends entirely on what the skill is doing for you:
 
 - **Cooldown stones** belong on your damage actives - your Fulgurous, your boss burst, your Meditation. More casts per minute is the most direct damage increase refinement offers, and on short-cooldown farming skills the effect compounds visibly.
 - **Time stones** belong on duration buffs - Fire Sword, Flowing Blade, Agile, Rage. A buff that covers more of the fight is worth more than its tooltip suggests, especially when several buffs need to overlap for a burst window.
-- **Heat stones** belong on per-attack ramping passives - Speed Sword, Earth's Will and their higher-grade cousins. Fast-attacking builds squeeze the most from these, since attack speed and reduced trigger counts multiply each other.
+- **Heat stones** belong on per-attack ramping passives - Speed Sword (every 5 attacks) and Earth's Will (every 7), the only two skills that count attacks. The other rampers, Burning Sword and Curved Blade, tick on a timer instead, so a Heat stone has no attack count to shorten on them. Fast-attacking builds squeeze the most from these, since attack speed and reduced trigger counts multiply each other.
 
 The mistake to avoid is treating stones as generic upgrades and slotting whatever's shiniest. A Time Stone on an instant-effect skill does nothing for you; a Cooldown Stone on an always-on passive is wasted. Read what the skill actually does, then pick the stone that bends its bottleneck.
 

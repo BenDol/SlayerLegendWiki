@@ -5,7 +5,7 @@ description: Every skill grade in Slayer Legend from Common through Immortal, wi
 tags:
   - skills
 category: Skills
-date: '2026-01-05'
+date: 2026-12-13
 order: 0
 ---
 # <span class="text-gray-900 dark:text-gray-100">Skills Overview</span>
@@ -30,7 +30,7 @@ Your starting toolkit, unlocking within the first few character levels: the four
 <img src="/images/content/skills/icons/LightningSlash.png" alt="" class="inline-image" style="display: inline-block; vertical-align: middle; width: 128px; height: 128px; margin: 0 0.25em;" data-inline="true" />
 
 # <span class="text-gray-900 dark:text-gray-100">Great Skills</span>
-The first step up: Lightning Stroke rains 30 strikes across the field, Hot Blast and Ice Shower widen your area damage, Power Strike doubles up on earth damage, Power Impact adds a stunning shockwave, and Agile speeds up your movement between packs.
+The first step up: Lightning Stroke rains 30 strikes across the field, Hot Blast hits the same range-3 area as Fire Slash at nearly four times the base damage (1,500% against 400%), Ice Shower stretches meteor coverage out to range 8, Power Strike doubles up on earth damage, Power Impact adds a stunning shockwave, and Agile speeds up your movement between packs.
 
 <img src="/images/content/skills/icons/LightningStroke.png" alt="" class="inline-image" style="display: inline-block; vertical-align: middle; width: 128px; height: 128px; margin: 0 0.25em;" data-inline="true" />
 
@@ -62,7 +62,7 @@ Rare grade introduces the ramping passives that anchor builds for the rest of th
 <img src="/images/content/skills/icons/08_EarthWill.png" alt="" class="inline-image" style="display: inline-block; vertical-align: middle; width: 128px; height: 128px; margin: 0 0.25em;" data-inline="true" />
 
 # <span class="text-gray-900 dark:text-gray-100">Epic Skills</span>
-Epic grade is where farming builds are born: Fulgurous - the half-second-cooldown charge - is the backbone of nearly every farming loadout in the community, backed by Flame Wave's splash damage. Iron Will and Wind Sword add permanent ATK and attack speed, Curved Blade ramps in battle, Dancing Waves dodges everything for a few seconds, and Life Mana restores HP and mana in one cast.
+Epic grade is where farming builds are born: Fulgurous - the half-second-cooldown charge - is the backbone of nearly every farming loadout in the community, backed by Flame Wave's splash damage. Iron Will and Wind Sword add permanent ATK and attack speed, Curved Blade ramps in battle, Dancing Waves dodges enemy attacks for 3.5 seconds (a little longer per level, and a few special attacks still land), and Life Mana restores HP and mana in one cast.
 
 <img src="/images/content/skills/icons/05_BlazeWave.png" alt="" class="inline-image" style="display: inline-block; vertical-align: middle; width: 128px; height: 128px; margin: 0 0.25em;" data-inline="true" />
 
@@ -79,7 +79,7 @@ Epic grade is where farming builds are born: Fulgurous - the half-second-cooldow
 <img src="/images/content/skills/icons/10_LifeStock.png" alt="" class="inline-image" style="display: inline-block; vertical-align: middle; width: 128px; height: 128px; margin: 0 0.25em;" data-inline="true" />
 
 # <span class="text-gray-900 dark:text-gray-100">Legendary Skills</span>
-The heavy artillery. Fire Blast and Giga Impact carry enormous multipliers, Hellfire Slash and Thunderbolt Slash cover huge areas, Giga Strike triples up for boss burst, and Red Lightning saturates the whole screen. The utility pieces matter just as much: Meditation instantly recharges your other cooldowns, and Rage converts missing HP into attack power.
+The heavy artillery. Fire Blast and Giga Impact carry enormous multipliers, Hellfire Slash and Thunderbolt Slash cover huge areas, Giga Strike triples up for boss burst, and Red Lightning saturates the whole screen. The utility pieces matter just as much: Meditation instantly charges 30% of every skill's cooldown (39% at its max level of 10), and Rage converts missing HP into attack power.
 
 <img src="/images/content/skills/icons/02_ExplosionSlash.png" alt="" class="inline-image" style="display: inline-block; vertical-align: middle; width: 128px; height: 128px; margin: 0 0.25em;" data-inline="true" />
 
@@ -119,7 +119,7 @@ The ultimates, one per element and then some: Pillar of Fire's growing flame col
 <img src="/images/content/skills/icons/06_Supernatural.png" alt="" class="inline-image" style="display: inline-block; vertical-align: middle; width: 128px; height: 128px; margin: 0 0.25em;" data-inline="true" />
 
 # <span class="text-gray-900 dark:text-gray-100">Immortal Skills</span>
-The top of the ladder, and both break the normal rules. Rave records the damage you deal over five seconds and releases a percentage of it back as bonus damage - it multiplies with every buff you can stack into its window. Mantra boosts total ATK and HP without even occupying a skill slot. Details in the [Skill Database](/database/skills).
+The top of the ladder, and both break the normal rules. Rave records the damage you deal to a single enemy over five seconds and releases a percentage of it back as bonus damage - it multiplies with every buff you can stack into its window. Mantra boosts total ATK and HP without even occupying a skill slot. Details in the [Skill Database](/database/skills).
 
 <img src="/images/content/skills/icons/16_BlazeDance.png" alt="" class="inline-image" style="display: inline-block; vertical-align: middle; width: 128px; height: 128px; margin: 0 0.25em;" data-inline="true" />
 

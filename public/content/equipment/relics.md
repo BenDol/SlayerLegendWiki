@@ -7,7 +7,7 @@ tags:
   - relics
   - end-game
 category: Equipment
-date: 2026-08-16
+date: 2026-12-13
 ---
 
 # <span class="text-gray-900 dark:text-gray-100">Relics Overview</span>
@@ -33,7 +33,7 @@ Relics are the quiet system of the equipment family: passive stat boosters (twel
 
 *"Lucky Pendent" and "Eye of Typoon" are the game's own spellings, not ours - they're listed here as they appear in-game so you can find them. If the game has added relics beyond these twelve, [add them](/meta/contributing).*
 
-The spread tells you the design intent: four combat fundamentals (damage, crit, HP, recovery), a set of utility lines (attack speed, gold, accuracy, dodge), and one relic per element mirroring the four attributes that run through [skills](/skills), [spirits](/spirits), and [Black Orbs](/equipment/black-orbs). The elemental relics scale harder at high levels than the flat utility ones, which fits their role as late-game multipliers on an established elemental build.
+The spread tells you the design intent: four combat fundamentals (damage, crit, HP, recovery), a set of utility lines (attack speed, gold, accuracy, dodge), and one relic per element mirroring the four attributes that run through [skills](/skills), [spirits](/spirits), and [Black Orbs](/equipment/black-orbs). The elemental relics only pay off once your build has committed to one attribute, so treat them as late-game multipliers rather than an early pick; the damage and crit relics, by contrast, help every build from the day you buy them.
 
 # <span class="text-gray-900 dark:text-gray-100">Leveling Relics</span>
 
