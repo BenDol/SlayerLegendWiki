@@ -1,5 +1,27 @@
 import frameworkConfig from './wiki-framework/tailwind.config.js';
 
+/**
+ * Article text in dark mode uses the framework's custom `dark:prose-dark` typography
+ * theme (PageViewer). That theme recolours h1-h4, bold text and quotes, but leaves the
+ * typography plugin's shared colour variables at their light-mode values, so table
+ * headers (and h5/h6, which read the same `--tw-prose-headings` variable) render
+ * near-black on the dark page, and row/header rules stay light-mode grey. These are the
+ * missing dark values, in the framework's own dark palette:
+ * - headings: gray-100, the colour the theme already gives h1-h4
+ * - th borders: gray-600, as the theme's blockquote border
+ * - td borders: gray-700, the app's standard `dark:border-gray-700`
+ * Layered on top of the framework's theme rather than replacing it, so the submodule
+ * stays untouched and its own dark rules keep applying.
+ */
+const PROSE_DARK_VARIABLES = {
+  '--tw-prose-headings': '#f3f4f6',
+  '--tw-prose-th-borders': '#4b5563',
+  '--tw-prose-td-borders': '#374151',
+};
+
+const frameworkTypography = frameworkConfig.theme?.extend?.typography ?? {};
+const frameworkProseDark = frameworkTypography.dark ?? {};
+
 /** @type {import('tailwindcss').Config} */
 export default {
   // Extend the framework's Tailwind configuration
@@ -75,6 +97,16 @@ export default {
         'surface-secondary': '#f5f5f5',
         'surface-tertiary': '#f0f0f0',
         'surface-elevated': '#fcfcfc',
+      },
+
+      // See PROSE_DARK_VARIABLES above. The typography plugin merges a `css` array in
+      // order, so the framework's dark rules apply first and these fill the gaps.
+      typography: {
+        ...frameworkTypography,
+        dark: {
+          ...frameworkProseDark,
+          css: [...[frameworkProseDark.css ?? []].flat(), PROSE_DARK_VARIABLES],
+        },
       },
     },
   },
