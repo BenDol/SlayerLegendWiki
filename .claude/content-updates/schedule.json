@@ -29,11 +29,13 @@
       "theme": "Skill Database: range and max-level columns",
       "focus": [
         "database/skills: add a Range column from skills.json (range 0 = Self); Flame Slash and Hellfire Slash disagree with their own descriptions (5 vs 4, 7 vs 6) - check in-game and use the in-game number",
-        "database/skills: add a max-level value column (value = base + upgrade x (maxLevel - 1), as SkillCard.jsx computes it)",
         "skills/skills: two icon galleries may show the wrong art (12_EarthCount.png under Common, 11_CycloneBlade.png under Epic) - check in-game before changing",
         "Find out what the passive skills' cooldown field means before the database shows it"
       ],
-      "ownerInput": "In-game check of the two range values and the two icons."
+      "ownerInput": "In-game check of the two range values and the two icons.",
+      "progress": [
+        "2026-12-18: database/skills gained an At Max Lv column for all 46 skills (published ahead of the cycle)"
+      ]
     },
     {
       "id": "2027-01-a",

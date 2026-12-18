@@ -326,7 +326,7 @@
   {
     "id": "database/skills",
     "title": "Skill Database",
-    "description": "Complete data reference for all 46 skills in Slayer Legend - element, MP cost, cooldown, max level, base values and per-level scaling for every grade.",
+    "description": "Complete data reference for all 46 skills in Slayer Legend - element, MP cost, cooldown, max level, base values, per-level scaling and the value each skill reaches at its level cap.",
     "content": "<span class=\"text-gray-900 dark:text-gray-100\">Skill Database</span> Every skill in the wiki's database - 46 of them - with the numbers that matter: element, MP cost, cooldown, level cap, and the effect with its base value and per-level growth. This data is the same dataset that powers the wiki's Skill Builder, so what you plan there matches what you read here. \"Base\" is the skill's value at level 1; each level adds the amount in parentheses. Damage actives cap at level 130, most buffs at 20. Fo",
     "section": "database",
     "sectionTitle": "Database",
@@ -337,7 +337,7 @@
       "database"
     ],
     "category": "Database",
-    "date": "2026-12-13T00:00:00.000Z",
+    "date": "2026-12-18T00:00:00.000Z",
     "order": 0
   },
   {
