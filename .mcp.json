@@ -1,9 +1,9 @@
 {
   "mcpServers": {
-    "agent-cohort": {
+    "wrenspace": {
       "command": "node",
       "args": [
-        ".wrenix/cohort-mcp.cjs"
+        ".wrenspace/cohort-mcp.cjs"
       ]
     }
   }

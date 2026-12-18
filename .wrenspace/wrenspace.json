@@ -1,0 +1,34 @@
+{
+  "terminal": {
+    "newTerminalWorktreeMode": "new",
+    "autoCloseOnWorktreeRemoved": true,
+    "showAutoCloseOnWorktreeRemovedNotification": true,
+    "autoCloseOnWorktreeRemovedMode": "confirm",
+    "autoCloseMinTerminalAgeMs": 60000,
+    "autoCloseRequireUserPrompt": true,
+    "worktreeNameFontSizeOffset": 0.5,
+    "autoCloseAutoModeIdleQuietMs": 5000
+  },
+  "agents": {
+    "worktree": {
+      "injectLifecycleMemory": true,
+      "resolveAction": {
+        "mode": "agent"
+      }
+    },
+    "newSessionModal": {
+      "enabled": true
+    },
+    "promptPrefix": ""
+  },
+  "theme": {},
+  "schemaVersion": 212,
+  "plugins": {
+    "settings": {
+      "quality-assurance": {
+        "setupCompletedAt": 1786133848643,
+        "qualityVision": "This is a community-facing game wiki: a parent project (content, config, game-specific tools) built on the `wiki-framework/` git submodule. Weigh findings against these priorities, in roughly this order:\n\n1. **Architectural boundaries are non-negotiable.** Flag ANY edit inside `wiki-framework/`, any framework→parent import, and any edit to `public/wiki-config.json` (root `wiki-config.json` is the only source of truth). Game-specific behavior belongs in `src/` and must be wired through the registry pattern in `main.jsx`, not by forking framework code.\n\n2. **User content is untrusted input.** All wiki content is community-authored and rendered in other users' browsers. Treat any `dangerouslySetInnerHTML`, any loosening of the `rehype-sanitize` whitelist, any new tag/attribute/protocol allowance, or any path that renders raw HTML/markdown before sanitization as a top-severity finding. Same for secrets: bot tokens (`WIKI_BOT_TOKEN`, `CDN_REPO_TOKEN`) belong only in serverless functions and env secrets — anything reaching `VITE_*`, client bundles, or logs is critical.\n\n3. **User data must survive round-trips.** Saved builds, loadouts, spirits, and familiars are real user work. Serialization/deserialization changes, cache keys, and schema shape changes must stay backward-compatible with already-saved data; silent data loss or a build that fails to reload outranks any performance concern.\n\n4. **Correctness over cleverness; UX flicker counts as a bug.** Loading state is checked before auth/error/content. Prefer named constants over magic numbers. Use the centralized `createLogger` — never bare `console.*` — and keep production logs to errors, warnings, and critical actions.\n\n5. **Don't regress the delivery contract.** Dynamic page loading + crawler detection (crawlers get static bundled content for SEO), cache TTL and stale-on-rate-limit fallbacks, conditional deploys and build-quota savings, and the search index after content changes.\n\nFindings should cite concrete failure scenarios; skip stylistic nits that don't affect users, data, or these boundaries.</vision>\n</invoke>"
+      }
+    }
+  }
+}
